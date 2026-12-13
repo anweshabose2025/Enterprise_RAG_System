@@ -1,4 +1,4 @@
-git clone "https://github.com/anweshabose2025/Enterprise_RAG_System.git"
+git clone "https://github.com/anweshabose2025/Enterprise_RAG_System.git" (Added readme, licence, gitignore)
 
 D:\KrishNaik_IndustryProjects\Enterprise_RAG_System>conda create -p venv python==3.12
 
@@ -7,3 +7,33 @@ D:\KrishNaik_IndustryProjects\Enterprise_RAG_System>conda activate "D:\KrishNaik
 (D:\KrishNaik_IndustryProjects\Enterprise_RAG_System\venv) D:\KrishNaik_IndustryProjects\Enterprise_RAG_System>pip install -r requirements.txt
 
 python create_structure.py
+
+git add .
+git commit -m "First commit"
+git push origin main
+
+AWS
+1) Sign in to AWS
+2) In AWS, there are several services like S3, Bedrock, EC2. We will provide access of only few of these services to EnterpriseRAG Application by creating IAM user.
+3) Go to IAM. Create EnterpriceRAG-IAM-user => Set permission "Attach policy document".  => Administrator Access. => Create User.
+4) Go to EnterpriceRAG-IAM-user. Security and Credentials. Create Access Key. CLI (We gonna use AWS from cmd-terminal only)
+5) Go to Amazon Bedrock, in model section, choose the models and paste it in .env
+6) Go to S3. Create Bucket => Name: enterpricerag-s3-bucket
+7) To upload files directly from browser (React/Next.js frontend) to AWS S3 bucket, we need to configure CORS (Cross-Origin Resource Sharing) permissions in S3 bucket. Open the bucket enterpricerag-s3-bucket => Permissions => CORS => See the code.
+
+Pinecone
+1) Create API key
+
+PostGreSQL
+1) In Render, create new postgresql database.
+In render, we are not allowed to see the tables, so we have to install some 3rd-party tool. So, install "SQLTools" and 
+"SQLTools PostgreSQL/Cockroach Driver" Extention in VSCode. Click SQLTools in the left of VScode => Add new connection => 
+Connection name* = Render PostGreSQL => Server Address* = dpg-dcfe2qc0916s73aotdv0-a.oregon-postgres.render.com =>
+Database* = enterpricerag_postgre_database => Username* = enterpricerag_user => SSL = Enabled => Test Connection => 
+Password = CFPn4oWHezEpNSoMSVLSgYYA7Tv6zzEf => save connection => connect now.
+All these things are there in .env
+EXTERNAL_DATABASE_URL = "postgresql://enterpricerag_user:CFPn4oWHezEpNSoMSVLSgYYA7Tv6zzEf@dpg-dcfe2qc0916s73aotdv0-a.oregon-postgres.render.com/enterpricerag_postgre_database?sslmode=require" 
+
+Rius Glassflow
+1) Go to rius-glassflow.com. Create an account.
+2) Create API key
