@@ -1,0 +1,9 @@
+git clone "https://github.com/anweshabose2025/Enterprise_RAG_System.git"
+
+D:\KrishNaik_IndustryProjects\Enterprise_RAG_System>conda create -p venv python==3.12
+
+D:\KrishNaik_IndustryProjects\Enterprise_RAG_System>conda activate "D:\KrishNaik_IndustryProjects\Enterprise_RAG_System\venv"
+
+(D:\KrishNaik_IndustryProjects\Enterprise_RAG_System\venv) D:\KrishNaik_IndustryProjects\Enterprise_RAG_System>pip install -r requirements.txt
+
+python create_structure.py
